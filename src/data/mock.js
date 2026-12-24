@@ -219,7 +219,7 @@ export const mockData = {
     description:
       "AssuredPixel is a remote-first digital studio building high-quality websites and digital experiences for ambitious businesses worldwide.",
     founded: "2024",
-    clientsServed: "4",
+    clientsServed: "5",
     averageGrowth: "100%",
   },
 

@@ -38,6 +38,30 @@ const projects = [
     image: "/portfolio/Rekrutklin-home.JPG",
     accent: "#6366F1",
   },
+  {
+    id: 4,
+    name: "Farasha Clinical Research Partners",
+    category: "Consulting Website",
+    country: "United States",
+    description:
+      "Boutique clinical operations consulting and talent placement website serving sponsors, CROs, and research sites nationwide. Built for trust and lead generation with consultation booking, service breakdowns, and candidate intake.",
+    stack: ["Next.js", "Tailwind CSS", "Vercel", "Calendly", "Resend", "Mailchimp"],
+    url: "https://www.farashacrp.com/",
+    image: "/portfolio/farasha-crp-home.JPG",
+    accent: "#1B2A4A",
+  },
+  {
+    id: 5,
+    name: "Prime Site Academy",
+    category: "E-Learning Platform",
+    country: "United States",
+    description:
+      "ICH E6(R3)-aligned clinical research training platform for site staff, coordinators, and new investigators. Features self-paced video courses, quizzes, verifiable certificates, 3-day free trials, Stripe checkout, and team licensing.",
+    stack: ["Next.js", "Tailwind CSS", "Stripe"],
+    url: "https://primesiteacademy.com/",
+    image: "/portfolio/primesiteacademy-home.JPG",
+    accent: "#0E8F8B",
+  },
 ];
 
 export const CaseStudiesSection = () => {
@@ -83,7 +107,7 @@ export const CaseStudiesSection = () => {
         </div>
 
         {/* Portfolio Grid */}
-        <div className="grid lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <div
               key={project.id}

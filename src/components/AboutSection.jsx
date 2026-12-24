@@ -10,7 +10,7 @@ const mockData = {
     description:
       "AssuredPixel is a remote-first digital studio that designs and builds high-quality websites and digital experiences for ambitious businesses. We combine strong design with clean development to deliver work that performs.",
     founded: "2024",
-    clientsServed: "4",
+    clientsServed: "5",
   },
 };
 

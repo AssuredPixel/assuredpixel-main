@@ -205,7 +205,7 @@ export const HeroSection = () => {
               >
                 {[
                   {
-                    value: "4+",
+                    value: "5+",
                     label: "Projects Delivered",
                     color: "text-teal-600 dark:text-teal-400"
                   },
@@ -269,6 +269,16 @@ export const HeroSection = () => {
                   },
                   {
                     label: "RekrutKlin",
+                    value: "Live ✓",
+                    color: "text-emerald-600 dark:text-emerald-400",
+                  },
+                  {
+                    label: "Farasha CRP",
+                    value: "Live ✓",
+                    color: "text-teal-600 dark:text-teal-400",
+                  },
+                  {
+                    label: "Prime Site Academy",
                     value: "Live ✓",
                     color: "text-emerald-600 dark:text-emerald-400",
                   },
