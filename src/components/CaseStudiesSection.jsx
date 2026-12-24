@@ -14,7 +14,7 @@ const CASES = [
     reverse: false,
   },
   {
-    domain: "farasha-project.vercel.app",
+    domain: "farashacrp.com",
     imgSrc: "/images/clients/a54b3b20-05a8-4386-bb1b-33bbd0bb54f8.jpg",
     imgAlt: "Full FarashaCRP homepage",
     imgBg: "#F5F2EC",
@@ -22,11 +22,11 @@ const CASES = [
     client: "FarashaCRP · USA",
     title: "One site for sponsors, research sites and talent.",
     body: "Farasha Clinical Research Partners works with three very different audiences: sponsors and CROs, research sites, and clinical professionals looking for their next role. We designed and built a site that gives each group a clear path in, with a calm, boutique feel that matches how Farasha works.",
-    previewUrl: "https://farasha-project.vercel.app/",
+    previewUrl: "https://www.farashacrp.com/",
     reverse: true,
   },
   {
-    domain: "staging.primesiteacademy.com",
+    domain: "primesiteacademy.com",
     imgSrc: "/images/clients/c8abcbf6-f3b1-4b44-b86a-f21a1c9b4fcf.jpg",
     imgAlt: "Prime Site Academy homepage",
     imgBg: "#FFFFFF",
@@ -34,7 +34,7 @@ const CASES = [
     client: "Prime Site Academy · USA",
     title: "Courses, students and progress, all in one place.",
     body: "Prime Site Academy sells self-paced clinical research courses written by a PI who runs real trials. We built the whole platform: the public site, sign-up with a free trial, a student portal with video lessons, quizzes and certificates, plus admin and staff dashboards to run it all.",
-    previewUrl: "https://staging.primesiteacademy.com/",
+    previewUrl: "https://primesiteacademy.com/",
     reverse: false,
   },
   {

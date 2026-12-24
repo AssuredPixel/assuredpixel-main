@@ -361,7 +361,7 @@ export function SelectedWorkSection() {
           imgBg="#F5F2EC"
           name="FarashaCRP"
           tags="USA · CLINICAL RESEARCH · WEBSITE"
-          previewUrl="https://farasha-project.vercel.app/"
+          previewUrl="https://www.farashacrp.com/"
         />
         <ProjectCard
           domain="primesiteacademy.com"
@@ -370,7 +370,7 @@ export function SelectedWorkSection() {
           imgBg="#0F2A4A"
           name="Prime Site Academy"
           tags="USA · EDUCATION · LMS"
-          previewUrl="https://staging.primesiteacademy.com/"
+          previewUrl="https://primesiteacademy.com/"
         />
         <ProjectCard
           domain="seasteelmarine.com"
