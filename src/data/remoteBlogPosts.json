@@ -48,22 +48,6 @@
     ]
   },
   {
-    "id": 4680413,
-    "title": "Meta ออกแบบ MCP tool ดีแค่ไหน เมื่อเทียบ 6 หลักที่ Anthropic สอน",
-    "description": "Meta ออกแบบ MCP tool ดีแค่ไหน เมื่อเทียบ 6 หลักที่ Anthropic สอน   โดย Nokka (นก-กา) | 18...",
-    "coverImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F05tf4kwd5a5n5kj4uufg.png",
-    "url": "https://dev.to/sarantoon/meta-kaebb-mcp-tool-diiaekhaihn-emuueethiiyb-6-hlakthii-anthropic-sn-9ok",
-    "readTime": "4 min read",
-    "publishedAt": "2026-09-18T04:57:15Z",
-    "author": {
-      "name": "Nokka",
-      "profileImage": "https://media2.dev.to/dynamic/image/width=640,height=640,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Fuser%2Fprofile_image%2F1405691%2F8c035863-4b8c-40d2-9d93-600d6816bc53.jpg"
-    },
-    "tags": [
-      "Marketing"
-    ]
-  },
-  {
     "id": 4676268,
     "title": "Your SEO and Accessibility Problems Can Share the Same Root Cause",
     "description": "DOM Structural Ambiguity Fix. How a product comparison table's relationships lived in layout instead of markup, and what broke when three different systems tried to read it.",

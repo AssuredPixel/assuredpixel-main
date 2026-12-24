@@ -1,8 +1,9 @@
 name: Daily Blog Update
 
 on:
-  schedule:
-    - cron: '0 0 * * *' # Midnight UTC every day
+  # Disabled daily auto-update schedule to stop failing daily Vercel builds
+  # schedule:
+  #   - cron: '0 0 * * *' # Midnight UTC every day
   workflow_dispatch: # Allows manual trigger from GitHub Actions tab
 
 jobs:
